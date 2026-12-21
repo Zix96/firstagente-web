@@ -58,11 +58,7 @@ header .ancho {
   flex-wrap: wrap;
 }
 .marca { font-size: 22px; text-decoration: none; display: flex; align-items: center; gap: 10px; }
-.marca i {
-  width: 14px; height: 14px; border-radius: 50%;
-  background: var(--mint);
-  box-shadow: 0 0 0 4px light-dark(#0b0b0c, #26272a);
-}
+.marca img { width: 34px; height: 34px; border-radius: 9px; flex: none; }
 nav { display: flex; gap: 22px; flex-wrap: wrap; }
 nav a { text-decoration: none; font-size: 15px; color: var(--soft); }
 nav a:hover { color: var(--ink); }
